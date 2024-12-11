@@ -50,6 +50,6 @@ _L'option sync fait les deux en même temps_
 
 Pour appliquer les modifications dans le répertoire hôte, il faut faire une pr (pull request).
 
+## Autres éléments utiles
 
-
-
+La commande git remote (à exécuter dans un dossier): initialise juste le dossier git depuis un répertoire distant, à utiliser si clone a mal fonctionné ou si le dossier git a été supprimé.
